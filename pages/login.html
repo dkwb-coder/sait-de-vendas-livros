@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | Livros do João</title>
+
+    <link rel="stylesheet" href="../global.css">
+    <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+    <main class="login-page">
+        <section class="login-card">
+            <div class="login-content">
+                <div class="logo">
+                    📚 <div>Livros do meu gosto</div>
+                </div>
+                <div class="login-title">
+                    <h1>Olá!</h1>
+                    <h2>Bem-vindo de volta</h2>
+                    <p>Entre na sua conta para continuar.</p>
+                </div>
+                <form action="" onsubmit="alert('Login realizado!')">
+                    <div class="input-group">
+                        <label for="email">E-mail</label>
+                        <input id="email"name="email"type="email"placeholder="Digite seu e-mail"autocomplete="email"required>
+                    </div>
+                    <div class="input-group">
+                        <label for="senha">Senha</label>
+                        <input id="senha"name="senha"type="password"placeholder="Digite sua senha"autocomplete="current-password"required>
+                    </div>
+                    <div class="login-options">
+                        <label class="remember">
+                            <input type="checkbox">
+                            <span>Lembrar de mim</span>
+                        </label>
+                        <a href="./esqueciSenha.html">
+                            Esqueceu a senha?
+                        </a>
+                    </div>
+                    <button type="submit">
+                        Entrar
+                    </button>
+                </form>
+                <div class="register">
+                    <p>
+                        Ainda não possui uma conta?
+                        <a href="./cadastro.html">Cadastre-se</a>
+                    </p>
+                    <a class="back-link" href="../index.html">← Voltar para o início
+                    </a>
+                </div>
+            </div>
+            <div class="login-image">
+                <img src="../imagens/sejaBemVindo.png"alt="Seja bem-vindo aos Livros do João">
+                <div class="image-overlay">
+                    <h2>Encontre sua próxima história.</h2>
+                    <p>
+                        Explore livros, descubra novos mundos
+                        e continue sua jornada.
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

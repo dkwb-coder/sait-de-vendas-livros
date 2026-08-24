@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Refazer senha</title>
+    <link rel="stylesheet" href="../global.css">
+    <link rel="stylesheet" href="esqueciSenha.css">
+</head>
+
+<body>
+    <main class="auth-card">
+        <div class="brand">Loja do meu gosto</div>
+
+        <h1>Esqueceu a senha?</h1>
+        <p class="subtitle">Sem crise. Digite seu email e mandamos um código para você criar uma nova.</p>
+
+        <form action="./login.html"
+            onsubmit="alert('Veja o seu email, lá está um código para você reformar a sua senha!')">
+            <input required placeholder="Coloque o seu email" type="email">
+            <button type="submit">Enviar código</button>
+        </form>
+
+        <a class="back-link" href="./login.html">← Não precisava não, voltar pro login.</a>
+
+        <img class="fun-gif" width="220" src="../assents/tenor.gif" alt="dança legal">
+    </main>
+</body>
+
+</html>

@@ -1,0 +1,135 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
+
+    background: #4b4763;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100vh;
+    padding: 40px 16px;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 420px;
+
+    background: #211d2e;
+    border-radius: 24px;
+
+    padding: 44px 38px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+    box-shadow: 0 30px 60px rgba(0, 0, 0, .35);
+}
+
+.brand {
+    color: #8b7ff0;
+    font-weight: 700;
+    letter-spacing: .5px;
+    font-size: 15px;
+    margin-bottom: 18px;
+}
+
+h1 {
+    margin: 0 0 10px;
+    color: #fff;
+    font-size: 26px;
+}
+
+.subtitle {
+    margin: 0 0 28px;
+    color: #9a95ae;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+input {
+    width: 100%;
+    padding: 14px 16px;
+
+    background: #2c2740;
+    border: 1px solid rgba(255, 255, 255, .08);
+    border-radius: 10px;
+
+    color: #fff;
+    font-size: 14px;
+    text-align: left;
+    transition: border-color .2s, background .2s;
+}
+
+input:focus {
+    outline: none;
+    border-color: #8b7ff0;
+    background: #322c49;
+}
+
+input::placeholder {
+    color: #7c7891;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: linear-gradient(135deg, #8b7ff0, #6d5fd6);
+    color: #fff;
+
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: filter .2s;
+}
+
+button:hover {
+    filter: brightness(1.1);
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 22px;
+
+    color: #9a95ae;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.back-link:hover {
+    color: #fff;
+}
+
+.fun-gif {
+    margin-top: 26px;
+    max-width: 100%;
+    border-radius: 12px;
+}
+
+@media (max-width: 480px) {
+    .auth-card {
+        padding: 34px 24px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+}
